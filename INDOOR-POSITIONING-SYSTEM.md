@@ -13,6 +13,7 @@ Android OS keeps list of all detected Wi-Fi Access Points in its database and pr
 
 # Chart
 |signal Strength Range       |	Position Relative to Access Point|
+|----------------------------|-----------------------------------|
 |-32 to 0                    |	VERY NEAR    |
 |-40 to -32                  |	CLOSE        |
 |-55 to -40                  |	MIDDLE       |
