@@ -44,6 +44,8 @@ For best results to map access points, device should be kept in middle of the ro
 ![](https://user-images.githubusercontent.com/89115879/129842116-362702e5-561a-4c4d-90ed-eba3aefdc494.PNG)
 ![](https://user-images.githubusercontent.com/89115879/129843481-29b84f1c-0828-4034-a3c6-c6efa4b2f36f.PNG)
 ![](https://user-images.githubusercontent.com/89115879/129848616-6b62cdcb-9875-42e8-b32c-35d88224ab56.PNG)
+![](https://user-images.githubusercontent.com/89115879/129849029-9c1993b2-7a17-49fa-a2f0-1f5eb66111c7.PNG)
+
 
 
 Access Point Selection Dialog
