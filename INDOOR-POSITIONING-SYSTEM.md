@@ -39,6 +39,7 @@ Here is the location mapping of Access Points from Arial View of Floor Map:
 ### AP 3: Bottom Left Corner of the Room
 ### AP 4: Bottom Right Corner of the Room
 For best results to map access points, device should be kept in middle of the room and then app will display the closest access points to map on the room.
+
 ![](https://user-images.githubusercontent.com/89115879/129841619-3c37962b-9ffb-4264-a32a-610c719ebd8c.PNG)
 ![](https://user-images.githubusercontent.com/89115879/129842116-362702e5-561a-4c4d-90ed-eba3aefdc494.PNG)
 ![](https://user-images.githubusercontent.com/89115879/129843481-29b84f1c-0828-4034-a3c6-c6efa4b2f36f.PNG)
