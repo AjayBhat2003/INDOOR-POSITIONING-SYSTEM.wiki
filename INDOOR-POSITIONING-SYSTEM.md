@@ -25,6 +25,7 @@ Android OS keeps list of all detected Wi-Fi Access Points in its database and pr
 
 Every time app scans the Access Points, it saves the list in its repository and then does the calculation. The calculation depends on the access points mapping of the room. We can define the Access Points for each room and in this app, we can define 4 access points at a time. For now we are only considering the count of Access Points & their Signal Strength levels in the room to calculate presence of the device in the room, in later development we can use the “Room Mapper” to pin point the location of the device within in the room as we will know the location of access point in the room. In this app, app will continuously check rooms and their access points. If more than 3 access points within the room are in range of “VERY_CLOSE”, “CLOSE” or “MIDDLE”, then there is high probability that device is within the room. For now, we are not considering information like room entered, exited time, adding this information into our calculation will also improve the accuracy.
 
+
 Home Screen
 This screen will show list of all nearby access points and their signal strength levels. List is sorted by closest access points to the device.
 
@@ -38,7 +39,7 @@ Here is the location mapping of Access Points from Arial View of Floor Map:
 ### AP 3: Bottom Left Corner of the Room
 ### AP 4: Bottom Right Corner of the Room
 For best results to map access points, device should be kept in middle of the room and then app will display the closest access points to map on the room.
-
+![](https://user-images.githubusercontent.com/89115879/129841619-3c37962b-9ffb-4264-a32a-610c719ebd8c.PNG)
 
 Access Point Selection Dialog
 Only single Access point can be selected at a time. Access points are sorted according to the signal strength levels.
