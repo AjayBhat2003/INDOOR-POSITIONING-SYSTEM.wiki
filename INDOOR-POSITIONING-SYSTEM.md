@@ -1,4 +1,4 @@
-Welcome to the INDOOR-POSITIONING-SYSTEM wiki!
+# Welcome to the INDOOR-POSITIONING-SYSTEM wiki!
 Jetpack Navigation is used
 Written in Kotlin
 Room DAO used for Database
@@ -20,6 +20,7 @@ Android OS keeps list of all detected Wi-Fi Access Points in its database and pr
 -70 to -67	FAR
 -80 to -70	NOT IN RANGE
 Anything Above	DISAPPEARED
+
 Every time app scans the Access Points, it saves the list in its repository and then does the calculation. The calculation depends on the access points mapping of the room. We can define the Access Points for each room and in this app, we can define 4 access points at a time. For now we are only considering the count of Access Points & their Signal Strength levels in the room to calculate presence of the device in the room, in later development we can use the “Room Mapper” to pin point the location of the device within in the room as we will know the location of access point in the room. In this app, app will continuously check rooms and their access points. If more than 3 access points within the room are in range of “VERY_CLOSE”, “CLOSE” or “MIDDLE”, then there is high probability that device is within the room. For now, we are not considering information like room entered, exited time, adding this information into our calculation will also improve the accuracy.
 
 Home Screen
