@@ -39,6 +39,7 @@ Here is the location mapping of Access Points from Arial View of Floor Map:
 ### AP 4: Bottom Right Corner of the Room
 For best results to map access points, device should be kept in middle of the room and then app will display the closest access points to map on the room.
 
+
 Access Point Selection Dialog
 Only single Access point can be selected at a time. Access points are sorted according to the signal strength levels.
 
