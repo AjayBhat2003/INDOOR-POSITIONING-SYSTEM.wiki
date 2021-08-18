@@ -33,10 +33,10 @@ In this screen we can select 4 access points in the room and also set the “Roo
 
 Here is the location mapping of Access Points from Arial View of Floor Map:
 
-AP 1: Top Left Corner of the Room
-AP 2: Top Right Corner of the Room
-AP 3: Bottom Left Corner of the Room
-AP 4: Bottom Right Corner of the Room
+### AP 1: Top Left Corner of the Room
+### AP 2: Top Right Corner of the Room
+### AP 3: Bottom Left Corner of the Room
+### AP 4: Bottom Right Corner of the Room
 For best results to map access points, device should be kept in middle of the room and then app will display the closest access points to map on the room.
 
 Access Point Selection Dialog
